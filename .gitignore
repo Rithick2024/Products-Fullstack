@@ -1,0 +1,16 @@
+# Python
+backend/venv/
+backend/__pycache__/
+*.pyc
+
+# Environment Variables
+backend/.env
+
+# Node Modules
+frontend/node_modules/
+
+# Frontend Build
+frontend/dist/
+
+# Mac
+.DS_Store
