@@ -1,16 +1,16 @@
+# Node
+node_modules/
+
+# React Build
+dist/
+
 # Python
-backend/venv/
-backend/__pycache__/
+venv/
+__pycache__/
 *.pyc
 
-# Environment Variables
-backend/.env
-
-# Node Modules
-frontend/node_modules/
-
-# Frontend Build
-frontend/dist/
+# Env
+.env
 
 # Mac
 .DS_Store
